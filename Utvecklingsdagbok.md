@@ -15,7 +15,7 @@ Jag har skapat en skiss över en hemsida där man ska kunna köra ett spel. Det 
 På en smartphone kommer optionsknappen finnas i sidomenyn istället för på startskärmen, för att ta mindre plats. Sidomeny knappen kommer istället finnas på den högra sida (Jag kanske ändrar detta senare).
 
 ### Vad har jag lärt mig
-Jag har lärt mig att planera upp hur min hemsida ska fungera på papper.
+Jag har lärt mig att planera upp på papper hur min hemsida ska fungera.
 
 ### Vad ska jag gör nästa gång?
 Nästa gång ska jag börja arbeta på hemsidans layout.
