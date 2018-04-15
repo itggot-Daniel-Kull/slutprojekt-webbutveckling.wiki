@@ -3,7 +3,7 @@
 
 ### Vad har jag lärt mig
 
-### Vad ska jag gör nästa gång?
+### Vad ska jag göra nästa gång?
 
 ***
 
@@ -17,6 +17,6 @@ På en smartphone kommer optionsknappen finnas i sidomenyn istället för på st
 ### Vad har jag lärt mig
 Jag har lärt mig att planera upp på papper hur min hemsida ska fungera.
 
-### Vad ska jag gör nästa gång?
+### Vad ska jag göra nästa gång?
 Nästa gång ska jag börja arbeta på hemsidans layout.
 Om jag hinner så vill jag också lägga till Stasis på sidan, så att jag enklare kan lägga till och arbeta med innehållet på de olika sidorna.
