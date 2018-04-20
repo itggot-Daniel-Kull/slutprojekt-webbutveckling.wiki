@@ -12,11 +12,15 @@
 ### Vad har jag gjort?
 Jag har skapat en ganska grundlig layout för hur hemsidan ska se ut. Jag skapade en aside med en ikon (som inte syns för tillfället). I framtiden ska man kunna gömma/visa asiden när man trycker på ikonen. Jag har skapat en titlebar där titeln ska stå. Nedanför titelbaren finns en content ruta där jag med hjälp av stasis ska kunna lägga in olika innehåll för de olika sidor. Jag har med hjälp av css lagt till transitions till länkarna i menubaren. Jag ändrade fonten på all text till roboto (fonten tog jag från googles font sida). Jag skapade första sidans content. Den innehåller en optionsknapp som skickar en alert när man trycker på den, en preliminär bild som ska föreställa spelet och en shuffleknapp som också skickar en alert när den aktiveras.
 
+Edit 2: Jag försökte fixa gridet till nästa gång men lyckades bara ta bort sidebaren. Jag planerar på att bryta min sketch och flytta ikonen för sidebaren till vänstersidan av titlebar och helt gömma sidebaren när den inte är aktiv.
+
 ### Vad har jag lärt mig
 Att man inte ska göra asiden som en del utav sidans grid. Den behöver stå fristående med en display: absolute; Så att den inte stör resten av innehållet på sidan. Just nu kommer jag behöva skriva om hela gridet pånsidan för att det ska fungera
 
 ### Vad ska jag göra nästa gång?
 Ändra gridet på sidan så att asiden står själv och inte använder grid.
+
+Edit 2: Finslipa gridet och lägg till sidebaren så att man kan navigera. Lägg till javascript för funktionen av knappen. Använd margin-left:25% för att flytta innehållet åt vänster och width: 25% för att flytta sidebaren.
 
 ***
 
