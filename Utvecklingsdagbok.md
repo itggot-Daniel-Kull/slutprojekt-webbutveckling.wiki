@@ -7,6 +7,16 @@
 
 ***
 
+# 2018 - 04 - 20
+
+### Vad har jag gjort?
+
+### Vad har jag lärt mig
+
+### Vad ska jag göra nästa gång?
+
+***
+
 # 2018 - 04 - 13
 
 ### Vad har jag gjort?
