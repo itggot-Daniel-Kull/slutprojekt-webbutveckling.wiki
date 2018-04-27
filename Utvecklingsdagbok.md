@@ -4,6 +4,24 @@
 ### Vad har jag lärt mig
 
 ### Vad ska jag göra nästa gång?
+***
+
+# 2018 - 04 - 27
+
+### Vad har jag gjort?
+Jag har flyttat titeln till layout sidan. Därmed kan jag ändra titeln via controller.rb så att den ändras beroende på vilken sida som laddas. 
+Jag har ändrat mitt grid så att knapparna är på samma rad.
+Jag började också använda keyframes till knapparna.
+Mycket småfixar.
+Redigerade utseendet.
+
+### Vad har jag lärt mig
+Att använda keyframe animations i css.
+
+### Vad ska jag göra nästa gång?
+Fixa skiten...
+Bestäm hur sidan ska se ut.
+Ändra så att sidan inte använder så mycket view -width och height, det blir kaos.
 
 ***
 
