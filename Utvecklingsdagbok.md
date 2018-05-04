@@ -6,6 +6,31 @@
 ### Vad ska jag göra nästa gång?
 ***
 
+# 2018 - 05 - 05
+### Vad har jag gjort?
+Bytte från opacity till rgba på overlayen för att testa om problemet med transition kvarstod. 
+Både rgba och opacity har problem med transition. Den hoppar över transition när den går från visibility: hidden, till visibility: visible.
+
+La till en how to play sida. 
+Photoshopade en bild till how to play sidan.
+La till startsidan i sidebaren.
+Fixade problem med img som fastnade i botten av sidan.
+La till about sidan. 
+Photoshopade bild för skaparen av sidan.
+Skapade informations panelen för skaparen.
+La till en "Show more..." text för att expandera texten för skaparen.
+La till javascript för att expandera texten.
+Fixade layouten för about page.
+Style:ade about page.
+
+### Vad har jag lärt mig
+Inget nytt
+
+### Vad ska jag göra nästa gång?
+Jag ska göra klart about sidan. (Lägga till en rubrik, brödtext om spelet. Alt bild)
+
+***
+
 # 2018 - 05 - 03
 ### Vad har jag gjort?
 La till javascript.
