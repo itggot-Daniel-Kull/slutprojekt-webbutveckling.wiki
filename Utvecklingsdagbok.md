@@ -8,6 +8,24 @@
 
 # 2018 - 05 - 05
 ### Vad har jag gjort?
+Gjorde headerns position till fixed.
+Ändrade till % istället för vw, vh. Hemsidan betedde sig konstigt med vw, vh.
+La till innehållet i about. (Titel och några paragrafer)
+Justerade storlekarna på body och .all divs.
+flyttade bordern på .about_game till .creator.
+La till en bakgrundsbild till about sidan.
+
+### Vad har jag lärt mig
+Att % kan vara bättre i vissa tillfällen.
+Att använda smartfilters i photoshop.
+
+### Vad ska jag göra nästa gång?
+Ändra designen på how to play till något liknande about sidan.
+
+***
+
+# 2018 - 05 - 04
+### Vad har jag gjort?
 Bytte från opacity till rgba på overlayen för att testa om problemet med transition kvarstod. 
 Både rgba och opacity har problem med transition. Den hoppar över transition när den går från visibility: hidden, till visibility: visible.
 
