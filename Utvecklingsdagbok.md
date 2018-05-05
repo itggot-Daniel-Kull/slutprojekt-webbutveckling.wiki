@@ -10,7 +10,7 @@
 ### Vad har jag gjort?
 Gjorde headerns position till fixed.
 Ändrade till % istället för vw, vh. Hemsidan betedde sig konstigt med vw, vh.
-La till innehållet i about. (Titel och några paragrafer)
+La till innehållet i about (Titel och några paragrafer).
 Justerade storlekarna på body och .all divs.
 flyttade bordern på .about_game till .creator.
 La till en bakgrundsbild till about sidan.
