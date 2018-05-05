@@ -21,6 +21,7 @@ Att använda smartfilters i photoshop.
 
 ### Vad ska jag göra nästa gång?
 Ändra designen på how to play till något liknande about sidan.
+Lägga in alla bilder i en gemensam fil och göra den till ett spritesheet.
 
 ***
 
