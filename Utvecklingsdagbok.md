@@ -6,6 +6,23 @@
 ### Vad ska jag göra nästa gång?
 ***
 
+# 2018 - 05 - 07
+### Vad har jag gjort?
+Flyttade about sidans css till en template page css fil. Därmed kan jag använda about sidans layout som template för alla sidor och skriva över det om det behövs.
+Korrigerade paddingen på paragraferna i template.
+Ändrade titel, mininote och text som passar till How to play sidan.
+Små justeringar i template.
+
+### Vad har jag lärt mig
+
+### Vad ska jag göra nästa gång?
+Ändra mininote imagen till något mer passande.
+Lägga in alla bilder i en gemensam fil och göra den till ett spritesheet.
+Fråga David, Daniel vad som behöver förbättras...
+
+
+***
+
 # 2018 - 05 - 05
 ### Vad har jag gjort?
 Gjorde headerns position till fixed.
