@@ -4,8 +4,20 @@
 ### Vad har jag lärt mig
 
 ### Vad ska jag göra nästa gång?
-***
 
+***
+# 2018 - 05 - 18
+### Vad har jag gjort?
+Mobilanpassade sidan. La till mediaquerys som styr för om sidan öppnats på mobilen. La till nya klasser för about och how_to_play page. Ändrade toggleCreatorText() så att den tar ett argument.
+
+### Vad har jag lärt mig
+
+### Vad ska jag göra nästa gång?
+Lägg in alla bilder i ett sprite sheet
+Lägg till bilder för telefonen i sprite sheet
+Lägg in random bilder i ett spritesheet, dela upp dem i stuff hemsidan som exempel bilder.
+
+***
 # 2018 - 05 - 07
 ### Vad har jag gjort?
 Flyttade about sidans css till en template page css fil. Därmed kan jag använda about sidans layout som template för alla sidor och skriva över det om det behövs.
