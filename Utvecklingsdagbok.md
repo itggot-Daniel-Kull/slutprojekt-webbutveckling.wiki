@@ -6,6 +6,31 @@
 ### Vad ska jag göra nästa gång?
 
 ***
+
+# 2018 - 05 - 19
+### Vad har jag gjort?
+La till lite underhållning på startsidan (la till en canvas och javascript till startsidan). 
+Justerade template css och mediaquerys för att fungera med landscapemode på telefonen. 
+Tog bort gridet från .all för att kunna använda canvas.
+La till en extra knapp i overlay.
+Skalade om massa bilder i fotoshop för att de skulle passa till random stuff sidan.
+Skapade stuff sidan.
+La in alla bilder som var till stuff sidan i ett sprite sheet.
+Ändrade sökväg på alla bilder.
+Delade upp bilderna i desktop och mobile mappar.
+Valde de nya mobilanpassade bilderna till mobil vyn. (Iphone 6s)
+
+### Vad har jag lärt mig
+Jag har lärt mig använda spritesheets och sätta kordinaterna för bakgrundsbilderna. 
+Jag har tränat mig på att justera bilder så att de passar ett visst format.
+Jag har tränat mig på att justera layouten för olika objekt.
+Jag har tränat mig på att använda mediaquerys för telefonen.
+
+### Vad ska jag göra nästa gång?
+Optionellt: Ändra options knappen på startsidan med keyframes så att den expanderar och visar en ny options meny.
+Klar
+
+***
 # 2018 - 05 - 18
 ### Vad har jag gjort?
 Mobilanpassade sidan. La till mediaquerys som styr för om sidan öppnats på mobilen. La till nya klasser för about och how_to_play page. Ändrade toggleCreatorText() så att den tar ett argument.
